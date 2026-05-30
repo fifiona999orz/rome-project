@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../Documents"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "cursor文件"
+	}
+}
